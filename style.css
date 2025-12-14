@@ -1,0 +1,175 @@
+body {
+    background-color: #1a1a1a;
+    color: white;
+    font-family: sans-serif;
+    margin: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Header */
+.header {
+    background-color: #222;
+    padding: 20px 0;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    width: 104px;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+nav {
+    flex-grow: 1;
+}
+
+.main-menu {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.menu-link {
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.search {
+    width: 24px;
+    font-weight: bold;
+}
+
+.lang {
+    width: 104px;
+}
+
+.lang-wrapper {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+    border: 1px solid white;
+    border-radius: 100px;
+    height: 24px;
+    width: 50px;
+}
+
+.lang-wrapper li {
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 24px;
+    position: relative;
+    z-index: 1;
+}
+
+.lang-wrapper a {
+    text-decoration: none;
+    color: gray;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.lang-wrapper a.is-active {
+    color: white;
+}
+
+.lang-wrapper .ua a.is-active::after {
+    content: '';
+    display: block;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: url('img/uk.png') no-repeat;
+    background-size: cover;
+    position: absolute;
+    top: 3px;
+    right: -31px;
+}
+
+.lang-wrapper .en a.is-active::before {
+    content: '';
+    display: block;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: url('img/en.png') no-repeat;
+    background-size: cover;
+    position: absolute;
+    top: 3px;
+    left: -31px;
+}
+
+/* Banner */
+#banner {
+    position: relative;
+    height: 720px;
+    display: flex;
+    align-items: center;
+}
+
+#banner .container {
+    display: flex;
+    align-items: center;
+}
+
+
+.content-wrapper {
+    width: 67%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    position: relative;
+    z-index: 9;
+}
+
+h1 {
+    margin: 0;
+    font-size: 48px;
+}
+
+.description {
+    font-size: 18px;
+    max-width: 500px;
+}
+
+.description p {
+    margin: 0;
+}
+
+.button {
+    text-decoration: none;
+    cursor: pointer;
+    background-color: #ff4d4d;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+    width: fit-content;
+}
+
+.image-wrapper {
+    position: absolute;
+    top: -80px;
+    right: 0;
+    z-index: 1;
+}
